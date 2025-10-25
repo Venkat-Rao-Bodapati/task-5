@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Order | Task 5 (Lazy Loading Demo)</title>
+  <link rel="stylesheet" href="style.min.css">
+  <script src="script.min.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍴 Food Order System - Lazy Loading Demo</h1>
+  </header>
+
+  <section class="menu">
+    <h2>Available Dishes</h2>
+    <div class="dishes">
+      <div class="dish">
+        <img src="burger.jpg" alt="Burger" loading="lazy">
+        <h3>Burger</h3>
+        <p>₹120</p>
+        <button onclick="addToOrder('Burger',120)">Add</button>
+      </div>
+
+      <div class="dish">
+        <img src="pizza.jpg" alt="Pizza" loading="lazy">
+        <h3>Pizza</h3>
+        <p>₹250</p>
+        <button onclick="addToOrder('Pizza',250)">Add</button>
+      </div>
+
+      <div class="dish">
+        <img src="pasta.jpg" alt="Pasta" loading="lazy">
+        <h3>Pasta</h3>
+        <p>₹180</p>
+        <button onclick="addToOrder('Pasta',180)">Add</button>
+      </div>
+
+      <div class="dish">
+        <img src="fries.jpg" alt="Fries" loading="lazy">
+        <h3>Fries</h3>
+        <p>₹100</p>
+        <button onclick="addToOrder('Fries',100)">Add</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="order">
+    <h2>Your Order</h2>
+    <ul id="orderList"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button id="clearBtn">Clear Order</button>
+  </section>
+
+  <section class="demo">
+    <h2>Lazy vs Eager Image Loading</h2>
+    <p>Scroll down to see the difference 👇</p>
+
+    <h3>🧱 Eager Loaded Image</h3>
+    <img src="big-image1.jpg" alt="Eager" loading="eager" class="demo-img">
+
+    <div style="height:200px;"></div>
+
+    <h3>🐢 Lazy Loaded Image</h3>
+    <img src="big-image2.jpg" alt="Lazy" loading="lazy" class="demo-img">
+  </section>
+
+  <footer>
+    <p>© 2025 Task 5 | Optimized Food Ordering Web App</p>
+  </footer>
+</body>
+</html>
